@@ -1,0 +1,34 @@
+MuktoPhonetic Attribution & Name-Preservation License (v1.0)
+
+Copyright (c) 2026 JSOrganizations (MuktoPhonetic)
+
+Permission is hereby granted, free of charge, to any person or organization
+obtaining a copy of this software, phonetic rule definitions, and associated
+documentation files (the "Work"), to use, copy, integrate, publish, and
+distribute the Work, subject strictly to ALL of the following conditions:
+
+1. Mandatory Credit Preservation:
+   All distributions, applications, forks, or derivative works that include
+   or use this Work (in whole or in part) MUST preserve the original
+   copyright notice, this license text, and visible attribution credit to
+   "JSOrganizations (MuktoPhonetic)" in their source repository, about/credits
+   screen, or documentation. Removing, hiding, or replacing the original
+   credit is strictly prohibited.
+
+2. Mandatory Layout Name Preservation:
+   The layout name "Mukto Phonetic" (or "মুক্ত ফোনেটিক") MUST be preserved
+   wherever this phonetic layout is presented to users. Modifying the
+   rules solely to rebrand or rename the layout as another original layout,
+   or removing the "Mukto Phonetic" name from the layout identity, is NOT
+   permitted. If you make rule modifications, you MUST retain clear visible
+   naming such as "<Your Variant> (Based on Mukto Phonetic)" along with
+   original attribution to JSOrganizations (MuktoPhonetic).
+
+3. No Warranty:
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE.

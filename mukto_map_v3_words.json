@@ -1,0 +1,997 @@
+{
+ "version": 3,
+ "letterGroups": {
+  "consonants": "bcdfghjklmnpqrstvwxyz",
+  "vowels": "aeiou",
+  "numbers": "1234567890"
+ },
+ "outputGroups": {
+  "ড্ড": [
+   "dhhdhh",
+   "dxdx"
+  ],
+  "ণ্ঢ": [
+   "nhdhhh"
+  ],
+  "ণ্ঠ": [
+   "nhthhh"
+  ],
+  "ষ্ঠ": [
+   "shthhh",
+   "shth"
+  ],
+  "ট্ট": [
+   "thhthh",
+   "txtx"
+  ],
+  "চ্ছ": [
+   "chchh",
+   "cchh",
+   "cch"
+  ],
+  "ক্ষ্ণ": [
+   "kkhnh",
+   "kshnh",
+   "qqhnh",
+   "qshnh"
+  ],
+  "ণ্ড": [
+   "nhdhh",
+   "nhdx"
+  ],
+  "ণ্ট": [
+   "nhthh",
+   "nhtx"
+  ],
+  "ষ্ট": [
+   "shthh",
+   "sht"
+  ],
+  "চ্চ": [
+   "chch",
+   "cc"
+  ],
+  "ঢ": [
+   "dhhh"
+  ],
+  "ক্ষ্ম": [
+   "kkhm",
+   "kshm",
+   "qqhm",
+   "qshm"
+  ],
+  "ক্ট": [
+   "kthh",
+   "qthh",
+   "ktx",
+   "qtx"
+  ],
+  "ল্ড": [
+   "ldhh",
+   "ldx"
+  ],
+  "ল্ট": [
+   "lthh",
+   "ltx"
+  ],
+  "ন্ড": [
+   "ndhh",
+   "ndx"
+  ],
+  "ঙ্গ": [
+   "nggg",
+   "nggx"
+  ],
+  "ঙ্ক্ষ": [
+   "nkkh",
+   "nksh",
+   "nqqh",
+   "nqsh"
+  ],
+  "ন্ট": [
+   "nthh",
+   "ntx"
+  ],
+  "প্ট": [
+   "pthh",
+   "ptx"
+  ],
+  "শ্চ": [
+   "shch",
+   "shc"
+  ],
+  "ষ্ণ": [
+   "shnh"
+  ],
+  "ষ্ফ": [
+   "shph"
+  ],
+  "স্ট": [
+   "sthh",
+   "stx"
+  ],
+  "ঠ": [
+   "thhh"
+  ],
+  "ট্ম": [
+   "thhm",
+   "txm"
+  ],
+  "ব্ধ": [
+   "bdh"
+  ],
+  "ভ্ল": [
+   "bhl"
+  ],
+  "ছ": [
+   "chh",
+   "ch"
+  ],
+  "দ্ভ": [
+   "dbh",
+   "dv"
+  ],
+  "দ্ধ": [
+   "ddh"
+  ],
+  "দ্ঘ": [
+   "dgh"
+  ],
+  "ড": [
+   "dhh",
+   "dx"
+  ],
+  "ধ্ম": [
+   "dhm"
+  ],
+  "ধ্ন": [
+   "dhn"
+  ],
+  "গ্ধ": [
+   "gdh"
+  ],
+  "ঘ্ন": [
+   "ghn"
+  ],
+  "হ্ণ": [
+   "hnh"
+  ],
+  "জ্ঝ": [
+   "jjh"
+  ],
+  "ক্ষ": [
+   "kkh",
+   "ksh",
+   "qqh",
+   "qsh",
+   "kx",
+   "qx"
+  ],
+  "ল্ফ": [
+   "lph"
+  ],
+  "ম্ভ": [
+   "mbh"
+  ],
+  "ম্ফ": [
+   "mph"
+  ],
+  "ঞ্ছ": [
+   "nch"
+  ],
+  "ন্ধ": [
+   "ndh"
+  ],
+  "ঙ": [
+   "ngg",
+   "ngx"
+  ],
+  "ঙ্ঘ": [
+   "ngh"
+  ],
+  "ঙ্ম": [
+   "ngm"
+  ],
+  "ণ্ম": [
+   "nhm"
+  ],
+  "ঞ্ঝ": [
+   "njh"
+  ],
+  "ঙ্খ": [
+   "nkh",
+   "nqh"
+  ],
+  "ণ্ণ": [
+   "nnh"
+  ],
+  "ন্থ": [
+   "nth"
+  ],
+  "ঞ": [
+   "nyx",
+   "nyy"
+  ],
+  "ফ্ল": [
+   "phl",
+   "fl"
+  ],
+  "ঢ়": [
+   "rhh",
+   "rhx"
+  ],
+  "ষ": [
+   "shh",
+   "shx",
+   "sx"
+  ],
+  "ষ্ক": [
+   "shk",
+   "shq"
+  ],
+  "শ্ল": [
+   "shl"
+  ],
+  "শ্ম": [
+   "shm"
+  ],
+  "শ্ন": [
+   "shn"
+  ],
+  "ষ্প": [
+   "shp"
+  ],
+  "স্খ": [
+   "skh",
+   "sqh"
+  ],
+  "স্ফ": [
+   "sph"
+  ],
+  "স্থ": [
+   "sth"
+  ],
+  "ষ্ম": [
+   "sxm"
+  ],
+  "ট": [
+   "thh",
+   "tx"
+  ],
+  "ত্থ": [
+   "tth"
+  ],
+  "ত্ত্র": [
+   "ttr"
+  ],
+  "ত্ত্ব": [
+   "ttw"
+  ],
+  "ব্ব": [
+   "bb"
+  ],
+  "ব্দ": [
+   "bd"
+  ],
+  "ভ": [
+   "bh",
+   "v"
+  ],
+  "ব্জ": [
+   "bj"
+  ],
+  "ব্ল": [
+   "bl"
+  ],
+  "দ্দ": [
+   "dd"
+  ],
+  "দ্গ": [
+   "dg"
+  ],
+  "ধ": [
+   "dh"
+  ],
+  "দ্ম": [
+   "dm"
+  ],
+  "জ্ঞ": [
+   "gg",
+   "jn"
+  ],
+  "ঘ": [
+   "gh"
+  ],
+  "গ্ল": [
+   "gl"
+  ],
+  "গ্ম": [
+   "gm"
+  ],
+  "গ্ন": [
+   "gn"
+  ],
+  "ঃ": [
+   "hh"
+  ],
+  "হ্ল": [
+   "hl"
+  ],
+  "হ্ম": [
+   "hm"
+  ],
+  "হ্ন": [
+   "hn"
+  ],
+  "ঝ": [
+   "jh"
+  ],
+  "জ্জ": [
+   "jj"
+  ],
+  "খ": [
+   "kh",
+   "qh"
+  ],
+  "ক্ক": [
+   "kk",
+   "qq"
+  ],
+  "ক্ল": [
+   "kl",
+   "ql"
+  ],
+  "ক্ম": [
+   "km",
+   "qm"
+  ],
+  "ক্স": [
+   "ks",
+   "qs",
+   "x"
+  ],
+  "ক্ত": [
+   "kt",
+   "qt"
+  ],
+  "ল্গ": [
+   "lg"
+  ],
+  "ল্ক": [
+   "lk",
+   "lq"
+  ],
+  "ল্ল": [
+   "ll"
+  ],
+  "ল্ম": [
+   "lm"
+  ],
+  "ল্প": [
+   "lp"
+  ],
+  "ম্ব": [
+   "mb"
+  ],
+  "ম্ল": [
+   "ml"
+  ],
+  "ম্ম": [
+   "mm"
+  ],
+  "ম্ন": [
+   "mn"
+  ],
+  "ম্প": [
+   "mp"
+  ],
+  "ঞ্চ": [
+   "nc"
+  ],
+  "ন্দ": [
+   "nd"
+  ],
+  "ণ": [
+   "nh"
+  ],
+  "ঞ্জ": [
+   "nj"
+  ],
+  "ঙ্ক": [
+   "nk",
+   "nq"
+  ],
+  "ন্ম": [
+   "nm"
+  ],
+  "ন্ন": [
+   "nn"
+  ],
+  "ন্স": [
+   "ns"
+  ],
+  "ন্ত": [
+   "nt"
+  ],
+  "ফ": [
+   "ph",
+   "f"
+  ],
+  "প্ল": [
+   "pl"
+  ],
+  "প্ন": [
+   "pn"
+  ],
+  "প্প": [
+   "pp"
+  ],
+  "প্স": [
+   "ps"
+  ],
+  "প্ত": [
+   "pt"
+  ],
+  "ড়": [
+   "rh",
+   "rx"
+  ],
+  "র‍্য": [
+   "ry"
+  ],
+  "শ": [
+   "sh"
+  ],
+  "স্ক": [
+   "sk",
+   "sq"
+  ],
+  "স্ল": [
+   "sl"
+  ],
+  "স্ম": [
+   "sm"
+  ],
+  "স্ন": [
+   "sn"
+  ],
+  "স্প": [
+   "sp"
+  ],
+  "স্ত": [
+   "st"
+  ],
+  "থ": [
+   "th"
+  ],
+  "ত্ম": [
+   "tm"
+  ],
+  "ত্ন": [
+   "tn"
+  ],
+  "ৎ": [
+   "tq"
+  ],
+  "ত্ত": [
+   "tt"
+  ],
+  "ঁ": [
+   "xq"
+  ],
+  "য়": [
+   "yx"
+  ],
+  "্": [
+   "zz"
+  ],
+  "৳": [
+   "$"
+  ],
+  "০": [
+   "0"
+  ],
+  "১": [
+   "1"
+  ],
+  "২": [
+   "2"
+  ],
+  "৩": [
+   "3"
+  ],
+  "৪": [
+   "4"
+  ],
+  "৫": [
+   "5"
+  ],
+  "৬": [
+   "6"
+  ],
+  "৭": [
+   "7"
+  ],
+  "৮": [
+   "8"
+  ],
+  "৯": [
+   "9"
+  ],
+  "ব": [
+   "b"
+  ],
+  "চ": [
+   "c"
+  ],
+  "দ": [
+   "d"
+  ],
+  "গ": [
+   "g"
+  ],
+  "হ": [
+   "h"
+  ],
+  "জ": [
+   "j"
+  ],
+  "ক": [
+   "k",
+   "q"
+  ],
+  "ল": [
+   "l"
+  ],
+  "ম": [
+   "m"
+  ],
+  "ন": [
+   "n"
+  ],
+  "প": [
+   "p"
+  ],
+  "স": [
+   "s"
+  ],
+  "ত": [
+   "t"
+  ],
+  "য": [
+   "z"
+  ]
+ },
+ "contextRules": {
+  "aoa": {
+   "normally": "আওয়া",
+   "cases": [
+    {
+     "before": "consonant",
+     "gives": "াওয়া"
+    }
+   ]
+  },
+  "eoa": {
+   "normally": "এওয়া",
+   "cases": [
+    {
+     "before": "consonant",
+     "gives": "েওয়া"
+    }
+   ]
+  },
+  "oii": {
+   "normally": "ঐ",
+   "cases": [
+    {
+     "before": "consonant",
+     "gives": "ৈ"
+    }
+   ]
+  },
+  "ouu": {
+   "normally": "ঔ",
+   "cases": [
+    {
+     "before": "consonant",
+     "gives": "ৌ"
+    }
+   ]
+  },
+  "rri": {
+   "normally": "ৃ",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "ঋ"
+    }
+   ]
+  },
+  "rxi": {
+   "normally": "ৃ",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "ঋ"
+    }
+   ]
+  },
+  "aa": {
+   "normally": "া",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "আ"
+    }
+   ]
+  },
+  "ae": {
+   "normally": "্যা",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "অ্যা"
+    }
+   ]
+  },
+  "ee": {
+   "normally": "ী",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "ঈ"
+    }
+   ]
+  },
+  "ii": {
+   "normally": "ী",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "ঈ"
+    }
+   ]
+  },
+  "ng": {
+   "normally": "ং",
+   "cases": [
+    {
+     "after": "vowel",
+     "gives": "ঙ্গ"
+    }
+   ]
+  },
+  "oa": {
+   "normally": "অআ",
+   "cases": [
+    {
+     "before": "consonant",
+     "after": "punctuation",
+     "gives": "োয়া"
+    },
+    {
+     "after": "punctuation",
+     "gives": "ওয়া"
+    },
+    {
+     "before": "consonant",
+     "gives": "আ"
+    }
+   ]
+  },
+  "oi": {
+   "normally": "ওই",
+   "cases": [
+    {
+     "before": "consonant",
+     "after": "consonant",
+     "gives": "ৈ"
+    },
+    {
+     "before": "not consonant",
+     "after": "consonant",
+     "gives": "ঐ"
+    },
+    {
+     "before": "consonant",
+     "gives": "ই"
+    }
+   ]
+  },
+  "oo": {
+   "normally": "ো",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "ও"
+    }
+   ]
+  },
+  "ou": {
+   "normally": "ঔ",
+   "cases": [
+    {
+     "before": "consonant",
+     "after": "consonant",
+     "gives": "ৌ"
+    },
+    {
+     "before": "not consonant",
+     "after": "consonant",
+     "gives": "ঔ"
+    },
+    {
+     "before": "consonant",
+     "gives": "উ"
+    }
+   ]
+  },
+  "uu": {
+   "normally": "ূ",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "ঊ"
+    }
+   ]
+  },
+  "wa": {
+   "normally": "ওয়া",
+   "cases": [
+    {
+     "before": "consonant",
+     "gives": "্বা"
+    }
+   ]
+  },
+  "we": {
+   "normally": "ওয়ে",
+   "cases": [
+    {
+     "before": "consonant",
+     "gives": "্বে"
+    }
+   ]
+  },
+  "wi": {
+   "normally": "ওয়ি",
+   "cases": [
+    {
+     "before": "consonant",
+     "gives": "্বি"
+    }
+   ]
+  },
+  "a": {
+   "normally": "া",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "আ"
+    }
+   ]
+  },
+  "e": {
+   "normally": "ে",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "এ"
+    }
+   ]
+  },
+  "i": {
+   "normally": "ি",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "ই"
+    }
+   ]
+  },
+  "o": {
+   "normally": "",
+   "cases": [
+    {
+     "before": "consonant",
+     "after": "punctuation",
+     "gives": "ো"
+    },
+    {
+     "before": "vowel",
+     "gives": "ও"
+    },
+    {
+     "before": "punctuation",
+     "after": "punctuation",
+     "gives": "ও"
+    },
+    {
+     "before": "punctuation",
+     "gives": "অ"
+    }
+   ]
+  },
+  "r": {
+   "normally": "র",
+   "cases": [
+    {
+     "before": [
+      "consonant",
+      "not exactly r",
+      "not exactly y",
+      "not exactly w"
+     ],
+     "gives": "্র"
+    },
+    {
+     "before": "not consonant",
+     "after": [
+      "not vowel",
+      "not exactly r",
+      "not punctuation"
+     ],
+     "gives": "র্"
+    }
+   ]
+  },
+  "u": {
+   "normally": "ু",
+   "cases": [
+    {
+     "before": "not consonant",
+     "gives": "উ"
+    }
+   ]
+  },
+  "w": {
+   "normally": "ও",
+   "cases": [
+    {
+     "before": "consonant",
+     "gives": "্ব"
+    }
+   ]
+  },
+  "y": {
+   "normally": "য়",
+   "cases": [
+    {
+     "before": "consonant",
+     "gives": "্য"
+    }
+   ]
+  }
+ },
+ "corrections": [
+  {
+   "find": "র্(?=(?:তাম|তেন|তে|তো|বো|বে|বেন|ছি|ছে|ছো|ছেন|লে|লো|লাম|লেন|লি)(?![ঀ-৿]))",
+   "replaceWith": "র"
+  },
+  {
+   "find": "ক্(?=(?:তাম|তেন|তে|লাম|লেন|লে)(?![ঀ-৿]))",
+   "replaceWith": "ক"
+  },
+  {
+   "find": "ন্(?=(?:তাম|তেন|তে)(?![ঀ-৿]))",
+   "replaceWith": "ন"
+  },
+  {
+   "find": "স্(?=(?:তাম|তেন|তে)(?![ঀ-৿]))",
+   "replaceWith": "স"
+  },
+  {
+   "find": "(?:(?<=্[ক-হড়-য়])|(?<=[ংঃ][ক-হড়-য়]))ো(?![ঀ-৿])",
+   "replaceWith": ""
+  }
+ ],
+ "similarLetters": {
+  "ত": [
+   "ট",
+   "ৎ"
+  ],
+  "থ": [
+   "ঠ"
+  ],
+  "দ": [
+   "ড"
+  ],
+  "ধ": [
+   "ঢ"
+  ],
+  "ন": [
+   "ণ"
+  ],
+  "স": [
+   "শ",
+   "ষ"
+  ],
+  "শ": [
+   "স",
+   "ষ"
+  ],
+  "ষ": [
+   "শ",
+   "স"
+  ],
+  "র": [
+   "ড়"
+  ],
+  "ড়": [
+   "র"
+  ],
+  "জ": [
+   "য"
+  ],
+  "য": [
+   "জ"
+  ],
+  "ি": [
+   "ী"
+  ],
+  "ী": [
+   "ি"
+  ],
+  "ু": [
+   "ূ"
+  ],
+  "ূ": [
+   "ু"
+  ],
+  "চ": [
+   "ছ"
+  ],
+  "ছ": [
+   "চ"
+  ],
+  "ই": [
+   "ঈ"
+  ],
+  "ঈ": [
+   "ই"
+  ],
+  "উ": [
+   "ঊ"
+  ],
+  "ঊ": [
+   "উ"
+  ],
+  "ং": [
+   "ঙ"
+  ],
+  "ঙ": [
+   "ং"
+  ],
+  "@silent_o": [
+   "ো"
+  ],
+  "@reph": [
+   "@plain_r"
+  ],
+  "@conjunct": [
+   "@split"
+  ]
+ },
+ "foldedLetters": {
+  "ো": "",
+  "ী": "ি",
+  "ূ": "ু",
+  "ঈ": "ই",
+  "ঊ": "উ",
+  "ষ": "শ",
+  "স": "শ",
+  "ট": "ত",
+  "ঠ": "থ",
+  "ড": "দ",
+  "ঢ": "ধ",
+  "ণ": "ন",
+  "ৎ": "ত",
+  "ড়": "র",
+  "ঢ়": "র",
+  "য": "জ",
+  "ঙ": "ং",
+  "্": "",
+  "ঁ": ""
+ }
+}

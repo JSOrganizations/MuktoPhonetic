@@ -1,0 +1,1696 @@
+{
+ "name": "Mukto Phonetic",
+ "version": "3.0",
+ "case_sensitive_chars": "",
+ "consonants": "bcdfghjklmnpqrstvwxyz",
+ "vowel": "aeiou",
+ "numbers": "1234567890",
+ "mapping": [
+  {
+   "in": "dhhdhh",
+   "out": "ড্ড",
+   "conditions": []
+  },
+  {
+   "in": "nhdhhh",
+   "out": "ণ্ঢ",
+   "conditions": []
+  },
+  {
+   "in": "nhthhh",
+   "out": "ণ্ঠ",
+   "conditions": []
+  },
+  {
+   "in": "shthhh",
+   "out": "ষ্ঠ",
+   "conditions": []
+  },
+  {
+   "in": "thhthh",
+   "out": "ট্ট",
+   "conditions": []
+  },
+  {
+   "in": "chchh",
+   "out": "চ্ছ",
+   "conditions": []
+  },
+  {
+   "in": "kkhnh",
+   "out": "ক্ষ্ণ",
+   "conditions": []
+  },
+  {
+   "in": "kshnh",
+   "out": "ক্ষ্ণ",
+   "conditions": []
+  },
+  {
+   "in": "nhdhh",
+   "out": "ণ্ড",
+   "conditions": []
+  },
+  {
+   "in": "nhthh",
+   "out": "ণ্ট",
+   "conditions": []
+  },
+  {
+   "in": "qqhnh",
+   "out": "ক্ষ্ণ",
+   "conditions": []
+  },
+  {
+   "in": "qshnh",
+   "out": "ক্ষ্ণ",
+   "conditions": []
+  },
+  {
+   "in": "shthh",
+   "out": "ষ্ট",
+   "conditions": []
+  },
+  {
+   "in": "cchh",
+   "out": "চ্ছ",
+   "conditions": []
+  },
+  {
+   "in": "chch",
+   "out": "চ্চ",
+   "conditions": []
+  },
+  {
+   "in": "dhhh",
+   "out": "ঢ",
+   "conditions": []
+  },
+  {
+   "in": "dxdx",
+   "out": "ড্ড",
+   "conditions": []
+  },
+  {
+   "in": "kkhm",
+   "out": "ক্ষ্ম",
+   "conditions": []
+  },
+  {
+   "in": "kshm",
+   "out": "ক্ষ্ম",
+   "conditions": []
+  },
+  {
+   "in": "kthh",
+   "out": "ক্ট",
+   "conditions": []
+  },
+  {
+   "in": "ldhh",
+   "out": "ল্ড",
+   "conditions": []
+  },
+  {
+   "in": "lthh",
+   "out": "ল্ট",
+   "conditions": []
+  },
+  {
+   "in": "ndhh",
+   "out": "ন্ড",
+   "conditions": []
+  },
+  {
+   "in": "nggg",
+   "out": "ঙ্গ",
+   "conditions": []
+  },
+  {
+   "in": "nggx",
+   "out": "ঙ্গ",
+   "conditions": []
+  },
+  {
+   "in": "nhdx",
+   "out": "ণ্ড",
+   "conditions": []
+  },
+  {
+   "in": "nhtx",
+   "out": "ণ্ট",
+   "conditions": []
+  },
+  {
+   "in": "nkkh",
+   "out": "ঙ্ক্ষ",
+   "conditions": []
+  },
+  {
+   "in": "nksh",
+   "out": "ঙ্ক্ষ",
+   "conditions": []
+  },
+  {
+   "in": "nqqh",
+   "out": "ঙ্ক্ষ",
+   "conditions": []
+  },
+  {
+   "in": "nqsh",
+   "out": "ঙ্ক্ষ",
+   "conditions": []
+  },
+  {
+   "in": "nthh",
+   "out": "ন্ট",
+   "conditions": []
+  },
+  {
+   "in": "pthh",
+   "out": "প্ট",
+   "conditions": []
+  },
+  {
+   "in": "qqhm",
+   "out": "ক্ষ্ম",
+   "conditions": []
+  },
+  {
+   "in": "qshm",
+   "out": "ক্ষ্ম",
+   "conditions": []
+  },
+  {
+   "in": "qthh",
+   "out": "ক্ট",
+   "conditions": []
+  },
+  {
+   "in": "shch",
+   "out": "শ্চ",
+   "conditions": []
+  },
+  {
+   "in": "shnh",
+   "out": "ষ্ণ",
+   "conditions": []
+  },
+  {
+   "in": "shph",
+   "out": "ষ্ফ",
+   "conditions": []
+  },
+  {
+   "in": "shth",
+   "out": "ষ্ঠ",
+   "conditions": []
+  },
+  {
+   "in": "sthh",
+   "out": "স্ট",
+   "conditions": []
+  },
+  {
+   "in": "thhh",
+   "out": "ঠ",
+   "conditions": []
+  },
+  {
+   "in": "thhm",
+   "out": "ট্ম",
+   "conditions": []
+  },
+  {
+   "in": "txtx",
+   "out": "ট্ট",
+   "conditions": []
+  },
+  {
+   "in": "aoa",
+   "out": "আওয়া",
+   "conditions": [
+    {
+     "out": "াওয়া",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "bdh",
+   "out": "ব্ধ",
+   "conditions": []
+  },
+  {
+   "in": "bhl",
+   "out": "ভ্ল",
+   "conditions": []
+  },
+  {
+   "in": "cch",
+   "out": "চ্ছ",
+   "conditions": []
+  },
+  {
+   "in": "chh",
+   "out": "ছ",
+   "conditions": []
+  },
+  {
+   "in": "dbh",
+   "out": "দ্ভ",
+   "conditions": []
+  },
+  {
+   "in": "ddh",
+   "out": "দ্ধ",
+   "conditions": []
+  },
+  {
+   "in": "dgh",
+   "out": "দ্ঘ",
+   "conditions": []
+  },
+  {
+   "in": "dhh",
+   "out": "ড",
+   "conditions": []
+  },
+  {
+   "in": "dhm",
+   "out": "ধ্ম",
+   "conditions": []
+  },
+  {
+   "in": "dhn",
+   "out": "ধ্ন",
+   "conditions": []
+  },
+  {
+   "in": "eoa",
+   "out": "এওয়া",
+   "conditions": [
+    {
+     "out": "েওয়া",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "gdh",
+   "out": "গ্ধ",
+   "conditions": []
+  },
+  {
+   "in": "ghn",
+   "out": "ঘ্ন",
+   "conditions": []
+  },
+  {
+   "in": "hnh",
+   "out": "হ্ণ",
+   "conditions": []
+  },
+  {
+   "in": "jjh",
+   "out": "জ্ঝ",
+   "conditions": []
+  },
+  {
+   "in": "kkh",
+   "out": "ক্ষ",
+   "conditions": []
+  },
+  {
+   "in": "ksh",
+   "out": "ক্ষ",
+   "conditions": []
+  },
+  {
+   "in": "ktx",
+   "out": "ক্ট",
+   "conditions": []
+  },
+  {
+   "in": "ldx",
+   "out": "ল্ড",
+   "conditions": []
+  },
+  {
+   "in": "lph",
+   "out": "ল্ফ",
+   "conditions": []
+  },
+  {
+   "in": "ltx",
+   "out": "ল্ট",
+   "conditions": []
+  },
+  {
+   "in": "mbh",
+   "out": "ম্ভ",
+   "conditions": []
+  },
+  {
+   "in": "mph",
+   "out": "ম্ফ",
+   "conditions": []
+  },
+  {
+   "in": "nch",
+   "out": "ঞ্ছ",
+   "conditions": []
+  },
+  {
+   "in": "ndh",
+   "out": "ন্ধ",
+   "conditions": []
+  },
+  {
+   "in": "ndx",
+   "out": "ন্ড",
+   "conditions": []
+  },
+  {
+   "in": "ngg",
+   "out": "ঙ",
+   "conditions": []
+  },
+  {
+   "in": "ngh",
+   "out": "ঙ্ঘ",
+   "conditions": []
+  },
+  {
+   "in": "ngm",
+   "out": "ঙ্ম",
+   "conditions": []
+  },
+  {
+   "in": "ngx",
+   "out": "ঙ",
+   "conditions": []
+  },
+  {
+   "in": "nhm",
+   "out": "ণ্ম",
+   "conditions": []
+  },
+  {
+   "in": "njh",
+   "out": "ঞ্ঝ",
+   "conditions": []
+  },
+  {
+   "in": "nkh",
+   "out": "ঙ্খ",
+   "conditions": []
+  },
+  {
+   "in": "nnh",
+   "out": "ণ্ণ",
+   "conditions": []
+  },
+  {
+   "in": "nqh",
+   "out": "ঙ্খ",
+   "conditions": []
+  },
+  {
+   "in": "nth",
+   "out": "ন্থ",
+   "conditions": []
+  },
+  {
+   "in": "ntx",
+   "out": "ন্ট",
+   "conditions": []
+  },
+  {
+   "in": "nyx",
+   "out": "ঞ",
+   "conditions": []
+  },
+  {
+   "in": "nyy",
+   "out": "ঞ",
+   "conditions": []
+  },
+  {
+   "in": "oii",
+   "out": "ঐ",
+   "conditions": [
+    {
+     "out": "ৈ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "ouu",
+   "out": "ঔ",
+   "conditions": [
+    {
+     "out": "ৌ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "phl",
+   "out": "ফ্ল",
+   "conditions": []
+  },
+  {
+   "in": "ptx",
+   "out": "প্ট",
+   "conditions": []
+  },
+  {
+   "in": "qqh",
+   "out": "ক্ষ",
+   "conditions": []
+  },
+  {
+   "in": "qsh",
+   "out": "ক্ষ",
+   "conditions": []
+  },
+  {
+   "in": "qtx",
+   "out": "ক্ট",
+   "conditions": []
+  },
+  {
+   "in": "rhh",
+   "out": "ঢ়",
+   "conditions": []
+  },
+  {
+   "in": "rhx",
+   "out": "ঢ়",
+   "conditions": []
+  },
+  {
+   "in": "rri",
+   "out": "ৃ",
+   "conditions": [
+    {
+     "out": "ঋ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "rxi",
+   "out": "ৃ",
+   "conditions": [
+    {
+     "out": "ঋ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "shc",
+   "out": "শ্চ",
+   "conditions": []
+  },
+  {
+   "in": "shh",
+   "out": "ষ",
+   "conditions": []
+  },
+  {
+   "in": "shk",
+   "out": "ষ্ক",
+   "conditions": []
+  },
+  {
+   "in": "shl",
+   "out": "শ্ল",
+   "conditions": []
+  },
+  {
+   "in": "shm",
+   "out": "শ্ম",
+   "conditions": []
+  },
+  {
+   "in": "shn",
+   "out": "শ্ন",
+   "conditions": []
+  },
+  {
+   "in": "shp",
+   "out": "ষ্প",
+   "conditions": []
+  },
+  {
+   "in": "shq",
+   "out": "ষ্ক",
+   "conditions": []
+  },
+  {
+   "in": "sht",
+   "out": "ষ্ট",
+   "conditions": []
+  },
+  {
+   "in": "shx",
+   "out": "ষ",
+   "conditions": []
+  },
+  {
+   "in": "skh",
+   "out": "স্খ",
+   "conditions": []
+  },
+  {
+   "in": "sph",
+   "out": "স্ফ",
+   "conditions": []
+  },
+  {
+   "in": "sqh",
+   "out": "স্খ",
+   "conditions": []
+  },
+  {
+   "in": "sth",
+   "out": "স্থ",
+   "conditions": []
+  },
+  {
+   "in": "stx",
+   "out": "স্ট",
+   "conditions": []
+  },
+  {
+   "in": "sxm",
+   "out": "ষ্ম",
+   "conditions": []
+  },
+  {
+   "in": "thh",
+   "out": "ট",
+   "conditions": []
+  },
+  {
+   "in": "tth",
+   "out": "ত্থ",
+   "conditions": []
+  },
+  {
+   "in": "ttr",
+   "out": "ত্ত্র",
+   "conditions": []
+  },
+  {
+   "in": "ttw",
+   "out": "ত্ত্ব",
+   "conditions": []
+  },
+  {
+   "in": "txm",
+   "out": "ট্ম",
+   "conditions": []
+  },
+  {
+   "in": "aa",
+   "out": "া",
+   "conditions": [
+    {
+     "out": "আ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "ae",
+   "out": "্যা",
+   "conditions": [
+    {
+     "out": "অ্যা",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "bb",
+   "out": "ব্ব",
+   "conditions": []
+  },
+  {
+   "in": "bd",
+   "out": "ব্দ",
+   "conditions": []
+  },
+  {
+   "in": "bh",
+   "out": "ভ",
+   "conditions": []
+  },
+  {
+   "in": "bj",
+   "out": "ব্জ",
+   "conditions": []
+  },
+  {
+   "in": "bl",
+   "out": "ব্ল",
+   "conditions": []
+  },
+  {
+   "in": "cc",
+   "out": "চ্চ",
+   "conditions": []
+  },
+  {
+   "in": "ch",
+   "out": "ছ",
+   "conditions": []
+  },
+  {
+   "in": "dd",
+   "out": "দ্দ",
+   "conditions": []
+  },
+  {
+   "in": "dg",
+   "out": "দ্গ",
+   "conditions": []
+  },
+  {
+   "in": "dh",
+   "out": "ধ",
+   "conditions": []
+  },
+  {
+   "in": "dm",
+   "out": "দ্ম",
+   "conditions": []
+  },
+  {
+   "in": "dv",
+   "out": "দ্ভ",
+   "conditions": []
+  },
+  {
+   "in": "dx",
+   "out": "ড",
+   "conditions": []
+  },
+  {
+   "in": "ee",
+   "out": "ী",
+   "conditions": [
+    {
+     "out": "ঈ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "fl",
+   "out": "ফ্ল",
+   "conditions": []
+  },
+  {
+   "in": "gg",
+   "out": "জ্ঞ",
+   "conditions": []
+  },
+  {
+   "in": "gh",
+   "out": "ঘ",
+   "conditions": []
+  },
+  {
+   "in": "gl",
+   "out": "গ্ল",
+   "conditions": []
+  },
+  {
+   "in": "gm",
+   "out": "গ্ম",
+   "conditions": []
+  },
+  {
+   "in": "gn",
+   "out": "গ্ন",
+   "conditions": []
+  },
+  {
+   "in": "hh",
+   "out": "ঃ",
+   "conditions": []
+  },
+  {
+   "in": "hl",
+   "out": "হ্ল",
+   "conditions": []
+  },
+  {
+   "in": "hm",
+   "out": "হ্ম",
+   "conditions": []
+  },
+  {
+   "in": "hn",
+   "out": "হ্ন",
+   "conditions": []
+  },
+  {
+   "in": "ii",
+   "out": "ী",
+   "conditions": [
+    {
+     "out": "ঈ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "jh",
+   "out": "ঝ",
+   "conditions": []
+  },
+  {
+   "in": "jj",
+   "out": "জ্জ",
+   "conditions": []
+  },
+  {
+   "in": "jn",
+   "out": "জ্ঞ",
+   "conditions": []
+  },
+  {
+   "in": "kh",
+   "out": "খ",
+   "conditions": []
+  },
+  {
+   "in": "kk",
+   "out": "ক্ক",
+   "conditions": []
+  },
+  {
+   "in": "kl",
+   "out": "ক্ল",
+   "conditions": []
+  },
+  {
+   "in": "km",
+   "out": "ক্ম",
+   "conditions": []
+  },
+  {
+   "in": "ks",
+   "out": "ক্স",
+   "conditions": []
+  },
+  {
+   "in": "kt",
+   "out": "ক্ত",
+   "conditions": []
+  },
+  {
+   "in": "kx",
+   "out": "ক্ষ",
+   "conditions": []
+  },
+  {
+   "in": "lg",
+   "out": "ল্গ",
+   "conditions": []
+  },
+  {
+   "in": "lk",
+   "out": "ল্ক",
+   "conditions": []
+  },
+  {
+   "in": "ll",
+   "out": "ল্ল",
+   "conditions": []
+  },
+  {
+   "in": "lm",
+   "out": "ল্ম",
+   "conditions": []
+  },
+  {
+   "in": "lp",
+   "out": "ল্প",
+   "conditions": []
+  },
+  {
+   "in": "lq",
+   "out": "ল্ক",
+   "conditions": []
+  },
+  {
+   "in": "mb",
+   "out": "ম্ব",
+   "conditions": []
+  },
+  {
+   "in": "ml",
+   "out": "ম্ল",
+   "conditions": []
+  },
+  {
+   "in": "mm",
+   "out": "ম্ম",
+   "conditions": []
+  },
+  {
+   "in": "mn",
+   "out": "ম্ন",
+   "conditions": []
+  },
+  {
+   "in": "mp",
+   "out": "ম্প",
+   "conditions": []
+  },
+  {
+   "in": "nc",
+   "out": "ঞ্চ",
+   "conditions": []
+  },
+  {
+   "in": "nd",
+   "out": "ন্দ",
+   "conditions": []
+  },
+  {
+   "in": "ng",
+   "out": "ং",
+   "conditions": [
+    {
+     "out": "ঙ্গ",
+     "checks": [
+      {
+       "type": "suffix",
+       "env": "vowel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "nh",
+   "out": "ণ",
+   "conditions": []
+  },
+  {
+   "in": "nj",
+   "out": "ঞ্জ",
+   "conditions": []
+  },
+  {
+   "in": "nk",
+   "out": "ঙ্ক",
+   "conditions": []
+  },
+  {
+   "in": "nm",
+   "out": "ন্ম",
+   "conditions": []
+  },
+  {
+   "in": "nn",
+   "out": "ন্ন",
+   "conditions": []
+  },
+  {
+   "in": "nq",
+   "out": "ঙ্ক",
+   "conditions": []
+  },
+  {
+   "in": "ns",
+   "out": "ন্স",
+   "conditions": []
+  },
+  {
+   "in": "nt",
+   "out": "ন্ত",
+   "conditions": []
+  },
+  {
+   "in": "oa",
+   "out": "অআ",
+   "conditions": [
+    {
+     "out": "োয়া",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      },
+      {
+       "type": "suffix",
+       "env": "punctuation"
+      }
+     ]
+    },
+    {
+     "out": "ওয়া",
+     "checks": [
+      {
+       "type": "suffix",
+       "env": "punctuation"
+      }
+     ]
+    },
+    {
+     "out": "আ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "oi",
+   "out": "ওই",
+   "conditions": [
+    {
+     "out": "ৈ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      },
+      {
+       "type": "suffix",
+       "env": "consonant"
+      }
+     ]
+    },
+    {
+     "out": "ঐ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      },
+      {
+       "type": "suffix",
+       "env": "consonant"
+      }
+     ]
+    },
+    {
+     "out": "ই",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "oo",
+   "out": "ো",
+   "conditions": [
+    {
+     "out": "ও",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "ou",
+   "out": "ঔ",
+   "conditions": [
+    {
+     "out": "ৌ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      },
+      {
+       "type": "suffix",
+       "env": "consonant"
+      }
+     ]
+    },
+    {
+     "out": "ঔ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      },
+      {
+       "type": "suffix",
+       "env": "consonant"
+      }
+     ]
+    },
+    {
+     "out": "উ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "ph",
+   "out": "ফ",
+   "conditions": []
+  },
+  {
+   "in": "pl",
+   "out": "প্ল",
+   "conditions": []
+  },
+  {
+   "in": "pn",
+   "out": "প্ন",
+   "conditions": []
+  },
+  {
+   "in": "pp",
+   "out": "প্প",
+   "conditions": []
+  },
+  {
+   "in": "ps",
+   "out": "প্স",
+   "conditions": []
+  },
+  {
+   "in": "pt",
+   "out": "প্ত",
+   "conditions": []
+  },
+  {
+   "in": "qh",
+   "out": "খ",
+   "conditions": []
+  },
+  {
+   "in": "ql",
+   "out": "ক্ল",
+   "conditions": []
+  },
+  {
+   "in": "qm",
+   "out": "ক্ম",
+   "conditions": []
+  },
+  {
+   "in": "qq",
+   "out": "ক্ক",
+   "conditions": []
+  },
+  {
+   "in": "qs",
+   "out": "ক্স",
+   "conditions": []
+  },
+  {
+   "in": "qt",
+   "out": "ক্ত",
+   "conditions": []
+  },
+  {
+   "in": "qx",
+   "out": "ক্ষ",
+   "conditions": []
+  },
+  {
+   "in": "rh",
+   "out": "ড়",
+   "conditions": []
+  },
+  {
+   "in": "rx",
+   "out": "ড়",
+   "conditions": []
+  },
+  {
+   "in": "ry",
+   "out": "র‍্য",
+   "conditions": []
+  },
+  {
+   "in": "sh",
+   "out": "শ",
+   "conditions": []
+  },
+  {
+   "in": "sk",
+   "out": "স্ক",
+   "conditions": []
+  },
+  {
+   "in": "sl",
+   "out": "স্ল",
+   "conditions": []
+  },
+  {
+   "in": "sm",
+   "out": "স্ম",
+   "conditions": []
+  },
+  {
+   "in": "sn",
+   "out": "স্ন",
+   "conditions": []
+  },
+  {
+   "in": "sp",
+   "out": "স্প",
+   "conditions": []
+  },
+  {
+   "in": "sq",
+   "out": "স্ক",
+   "conditions": []
+  },
+  {
+   "in": "st",
+   "out": "স্ত",
+   "conditions": []
+  },
+  {
+   "in": "sx",
+   "out": "ষ",
+   "conditions": []
+  },
+  {
+   "in": "th",
+   "out": "থ",
+   "conditions": []
+  },
+  {
+   "in": "tm",
+   "out": "ত্ম",
+   "conditions": []
+  },
+  {
+   "in": "tn",
+   "out": "ত্ন",
+   "conditions": []
+  },
+  {
+   "in": "tq",
+   "out": "ৎ",
+   "conditions": []
+  },
+  {
+   "in": "tt",
+   "out": "ত্ত",
+   "conditions": []
+  },
+  {
+   "in": "tx",
+   "out": "ট",
+   "conditions": []
+  },
+  {
+   "in": "uu",
+   "out": "ূ",
+   "conditions": [
+    {
+     "out": "ঊ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "wa",
+   "out": "ওয়া",
+   "conditions": [
+    {
+     "out": "্বা",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "we",
+   "out": "ওয়ে",
+   "conditions": [
+    {
+     "out": "্বে",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "wi",
+   "out": "ওয়ি",
+   "conditions": [
+    {
+     "out": "্বি",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "xq",
+   "out": "ঁ",
+   "conditions": []
+  },
+  {
+   "in": "yx",
+   "out": "য়",
+   "conditions": []
+  },
+  {
+   "in": "zz",
+   "out": "্",
+   "conditions": []
+  },
+  {
+   "in": "$",
+   "out": "৳",
+   "conditions": []
+  },
+  {
+   "in": "0",
+   "out": "০",
+   "conditions": []
+  },
+  {
+   "in": "1",
+   "out": "১",
+   "conditions": []
+  },
+  {
+   "in": "2",
+   "out": "২",
+   "conditions": []
+  },
+  {
+   "in": "3",
+   "out": "৩",
+   "conditions": []
+  },
+  {
+   "in": "4",
+   "out": "৪",
+   "conditions": []
+  },
+  {
+   "in": "5",
+   "out": "৫",
+   "conditions": []
+  },
+  {
+   "in": "6",
+   "out": "৬",
+   "conditions": []
+  },
+  {
+   "in": "7",
+   "out": "৭",
+   "conditions": []
+  },
+  {
+   "in": "8",
+   "out": "৮",
+   "conditions": []
+  },
+  {
+   "in": "9",
+   "out": "৯",
+   "conditions": []
+  },
+  {
+   "in": "a",
+   "out": "া",
+   "conditions": [
+    {
+     "out": "আ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "b",
+   "out": "ব",
+   "conditions": []
+  },
+  {
+   "in": "c",
+   "out": "চ",
+   "conditions": []
+  },
+  {
+   "in": "d",
+   "out": "দ",
+   "conditions": []
+  },
+  {
+   "in": "e",
+   "out": "ে",
+   "conditions": [
+    {
+     "out": "এ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "f",
+   "out": "ফ",
+   "conditions": []
+  },
+  {
+   "in": "g",
+   "out": "গ",
+   "conditions": []
+  },
+  {
+   "in": "h",
+   "out": "হ",
+   "conditions": []
+  },
+  {
+   "in": "i",
+   "out": "ি",
+   "conditions": [
+    {
+     "out": "ই",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "j",
+   "out": "জ",
+   "conditions": []
+  },
+  {
+   "in": "k",
+   "out": "ক",
+   "conditions": []
+  },
+  {
+   "in": "l",
+   "out": "ল",
+   "conditions": []
+  },
+  {
+   "in": "m",
+   "out": "ম",
+   "conditions": []
+  },
+  {
+   "in": "n",
+   "out": "ন",
+   "conditions": []
+  },
+  {
+   "in": "o",
+   "out": "",
+   "conditions": [
+    {
+     "out": "ো",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      },
+      {
+       "type": "suffix",
+       "env": "punctuation"
+      }
+     ]
+    },
+    {
+     "out": "ও",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "vowel"
+      }
+     ]
+    },
+    {
+     "out": "ও",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "punctuation"
+      },
+      {
+       "type": "suffix",
+       "env": "punctuation"
+      }
+     ]
+    },
+    {
+     "out": "অ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "punctuation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "p",
+   "out": "প",
+   "conditions": []
+  },
+  {
+   "in": "q",
+   "out": "ক",
+   "conditions": []
+  },
+  {
+   "in": "r",
+   "out": "র",
+   "conditions": [
+    {
+     "out": "্র",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      },
+      {
+       "type": "prefix",
+       "env": "!exact",
+       "value": "r"
+      },
+      {
+       "type": "prefix",
+       "env": "!exact",
+       "value": "y"
+      },
+      {
+       "type": "prefix",
+       "env": "!exact",
+       "value": "w"
+      }
+     ]
+    },
+    {
+     "out": "র্",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      },
+      {
+       "type": "suffix",
+       "env": "!vowel"
+      },
+      {
+       "type": "suffix",
+       "env": "!exact",
+       "value": "r"
+      },
+      {
+       "type": "suffix",
+       "env": "!punctuation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "s",
+   "out": "স",
+   "conditions": []
+  },
+  {
+   "in": "t",
+   "out": "ত",
+   "conditions": []
+  },
+  {
+   "in": "u",
+   "out": "ু",
+   "conditions": [
+    {
+     "out": "উ",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "!consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "v",
+   "out": "ভ",
+   "conditions": []
+  },
+  {
+   "in": "w",
+   "out": "ও",
+   "conditions": [
+    {
+     "out": "্ব",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "x",
+   "out": "ক্স",
+   "conditions": []
+  },
+  {
+   "in": "y",
+   "out": "য়",
+   "conditions": [
+    {
+     "out": "্য",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "z",
+   "out": "য",
+   "conditions": []
+  }
+ ]
+}
