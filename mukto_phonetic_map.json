@@ -227,6 +227,35 @@
    "conditions": []
   },
   {
+   "in": "oyy",
+   "out": "অ্য্য",
+   "conditions": [
+    {
+     "out": "অ্য",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "punctuation"
+      }
+     ]
+    },
+    {
+     "out": "য়্য",
+     "checks": [
+      {
+       "type": "prefix",
+       "env": "consonant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "in": "zzz",
+   "out": "্",
+   "conditions": []
+  },
+  {
    "in": "aoa",
    "out": "আওয়া",
    "conditions": [
@@ -1352,7 +1381,7 @@
   },
   {
    "in": "zz",
-   "out": "্",
+   "out": "্য",
    "conditions": []
   },
   {

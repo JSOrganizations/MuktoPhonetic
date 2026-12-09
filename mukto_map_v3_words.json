@@ -483,7 +483,7 @@
    "yx"
   ],
   "্": [
-   "zz"
+   "zzz"
   ],
   "৳": [
    "$"
@@ -560,6 +560,9 @@
   ],
   "য": [
    "z"
+  ],
+  "্য": [
+   "zz"
   ]
  },
  "contextRules": {
@@ -860,6 +863,19 @@
     {
      "before": "consonant",
      "gives": "্য"
+    }
+   ]
+  },
+  "oyy": {
+   "normally": "অ্য্য",
+   "cases": [
+    {
+     "before": "punctuation",
+     "gives": "অ্য"
+    },
+    {
+     "before": "consonant",
+     "gives": "য়্য"
     }
    ]
   }
