@@ -687,11 +687,6 @@
    "normally": "ওই",
    "cases": [
     {
-     "before": "consonant",
-     "after": "consonant",
-     "gives": "ৈ"
-    },
-    {
      "before": "not consonant",
      "after": "consonant",
      "gives": "ঐ"
@@ -714,11 +709,6 @@
   "ou": {
    "normally": "ঔ",
    "cases": [
-    {
-     "before": "consonant",
-     "after": "consonant",
-     "gives": "ৌ"
-    },
     {
      "before": "not consonant",
      "after": "consonant",

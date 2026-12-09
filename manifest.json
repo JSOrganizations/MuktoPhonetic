@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "packId": "mukto_phonetic",
   "name": "Mukto Phonetic",
-  "version": 4,
-  "versionName": "3.0.1",
+  "version": 5,
+  "versionName": "3.0.2",
   "engineFormat": "mukto_phonetic_v1",
   "license": "MuktoPhonetic-Attribution-1.0",
   "minAppVersionCode": 1,
   "files": {
     "map": {
       "file": "mukto_phonetic_map.json",
-      "bytes": 24794,
-      "sha256": "3f26027e209c64fb6f1a1bbf607ca2299b6cd4c6c0ebfe05a2dd77ba8f5b9b21"
+      "bytes": 24386,
+      "sha256": "c49251ca3b4db21222b707500eb3b208c322e694f5530fdac2ca4dd58e5d56e0"
     },
     "words": {
       "file": "mukto_phonetic_words.json",
@@ -25,8 +25,8 @@
     },
     "source": {
       "file": "mukto_map_v3_words.json",
-      "bytes": 11866,
-      "sha256": "f1ffb1cd117eea8b0ca05721779be559b9ef9d59af1f7bff7db613589e7db019"
+      "bytes": 11690,
+      "sha256": "77a3a91de798e7dd28e02db5d9fecd92172d55c9b0251eeadf2c6623453f501c"
     }
   }
 }

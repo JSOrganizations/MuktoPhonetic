@@ -1062,19 +1062,6 @@
    "out": "ওই",
    "conditions": [
     {
-     "out": "ৈ",
-     "checks": [
-      {
-       "type": "prefix",
-       "env": "consonant"
-      },
-      {
-       "type": "suffix",
-       "env": "consonant"
-      }
-     ]
-    },
-    {
      "out": "ঐ",
      "checks": [
       {
@@ -1117,19 +1104,6 @@
    "in": "ou",
    "out": "ঔ",
    "conditions": [
-    {
-     "out": "ৌ",
-     "checks": [
-      {
-       "type": "prefix",
-       "env": "consonant"
-      },
-      {
-       "type": "suffix",
-       "env": "consonant"
-      }
-     ]
-    },
     {
      "out": "ঔ",
      "checks": [
